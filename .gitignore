@@ -171,3 +171,5 @@ demo/
 .samurai-worker-research/
 runtime/
 checkpoints/
+# required by the python-uv canary
+.venv/
